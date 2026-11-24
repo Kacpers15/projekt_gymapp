@@ -1,4 +1,4 @@
-package dto;
+package org.example.projekt_gymapp.dto;
 
 import jakarta.validation.constraints.*;
 
