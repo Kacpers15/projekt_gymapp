@@ -1,4 +1,4 @@
-package dto;
+package org.example.projekt_gymapp.dto;
 
 import org.example.projekt_gymapp.model.enums.ClassStatus;
 

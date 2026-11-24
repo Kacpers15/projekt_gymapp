@@ -1,10 +1,12 @@
 package org.example.projekt_gymapp.service;
 
+import org.example.projekt_gymapp.dto.GymClassRequest;
+import org.example.projekt_gymapp.dto.GymClassResponse;
 import org.example.projekt_gymapp.dto.*;
 import org.example.projekt_gymapp.exception.BusinessException;
 import org.example.projekt_gymapp.exception.NotFoundException;
-import org.example.projekt_gymapp.GymClass;
-import org.example.projekt_gymapp.User;
+import org.example.projekt_gymapp.model.GymClass;
+import org.example.projekt_gymapp.model.User;
 import org.example.projekt_gymapp.model.enums.BookingStatus;
 import org.example.projekt_gymapp.model.enums.ClassStatus;
 import org.example.projekt_gymapp.model.enums.Role;
