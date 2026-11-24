@@ -1,11 +1,11 @@
 package org.example.projekt_gymapp.service;
 
-import com.example.demo.dto.*;
-import com.example.demo.exception.BusinessException;
-import com.example.demo.exception.NotFoundException;
-import com.example.demo.model.User;
-import com.example.demo.model.enums.Role;
-import com.example.demo.repository.UserRepository;
+import org.example.projekt_gymapp.dto.*;
+import org.example.projekt_gymapp.exception.BusinessException;
+import org.example.projekt_gymapp.exception.NotFoundException;
+import org.example.projekt_gymapp.model.User;
+import org.example.projekt_gymapp.model.enums.Role;
+import org.example.projekt_gymapp.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.crypto.password.PasswordEncoder;

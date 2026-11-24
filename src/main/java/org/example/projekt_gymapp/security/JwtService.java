@@ -1,7 +1,7 @@
 package org.example.projekt_gymapp.security;
 
-import com.example.demo.model.User;
-import com.example.demo.model.enums.Role;
+import org.example.projekt_gymapp.model.User;
+import org.example.projekt_gymapp.model.enums.Role;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.JwtException;
 import io.jsonwebtoken.Jwts;

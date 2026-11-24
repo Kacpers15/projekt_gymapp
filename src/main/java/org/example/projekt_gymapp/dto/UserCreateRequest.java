@@ -1,6 +1,6 @@
 package org.example.projekt_gymapp.dto;
 
-import com.example.demo.model.enums.Role;
+import org.example.projekt_gymapp.model.enums.Role;
 import jakarta.validation.constraints.*;
 
 import java.time.LocalDate;

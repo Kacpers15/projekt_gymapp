@@ -2,7 +2,7 @@ package org.example.projekt_gymapp.service;
 
 import org.example.projekt_gymapp.dto.DtoMapper;
 import org.example.projekt_gymapp.dto.PaymentResponse;
-import com.example.demo.repository.PaymentRepository;
+import org.example.projekt_gymapp.repository.PaymentRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

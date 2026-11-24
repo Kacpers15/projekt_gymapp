@@ -1,7 +1,7 @@
 package org.example.projekt_gymapp.repository;
 
-import com.example.demo.model.Membership;
-import com.example.demo.model.enums.MembershipStatus;
+import org.example.projekt_gymapp.model.Membership;
+import org.example.projekt_gymapp.model.enums.MembershipStatus;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;

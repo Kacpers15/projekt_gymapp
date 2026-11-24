@@ -1,6 +1,6 @@
 package org.example.projekt_gymapp.dto;
 
-import com.example.demo.model.enums.Role;
+import org.example.projekt_gymapp.model.enums.Role;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Past;

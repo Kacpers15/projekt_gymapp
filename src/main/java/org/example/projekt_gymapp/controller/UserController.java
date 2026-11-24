@@ -1,9 +1,9 @@
 package org.example.projekt_gymapp.controller;
 
-import com.example.demo.dto.*;
-import com.example.demo.model.enums.Role;
-import com.example.demo.security.AuthUser;
-import com.example.demo.service.UserService;
+import org.example.projekt_gymapp.dto.*;
+import org.example.projekt_gymapp.model.enums.Role;
+import org.example.projekt_gymapp.security.AuthUser;
+import org.example.projekt_gymapp.service.UserService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;

@@ -1,8 +1,8 @@
 package org.example.projekt_gymapp.controller;
 
 import org.example.projekt_gymapp.dto.PaymentResponse;
-import org.example.projekt_gymapp.dto.security.AuthUser;
-import org.example.projekt_gymapp.dto.service.PaymentService;
+import org.example.projekt_gymapp.security.AuthUser;
+import org.example.projekt_gymapp.service.PaymentService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import lombok.RequiredArgsConstructor;

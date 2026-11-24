@@ -1,6 +1,6 @@
 package org.example.projekt_gymapp.security;
 
-import com.example.demo.model.enums.Role;
+import org.example.projekt_gymapp.model.enums.Role;
 
 /** Zalogowany użytkownik odczytany z tokenu JWT (principal w SecurityContext). */
 public record AuthUser(Long id, String email, Role role) {

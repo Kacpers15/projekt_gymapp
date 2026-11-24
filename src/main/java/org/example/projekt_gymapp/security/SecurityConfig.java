@@ -1,6 +1,6 @@
 package org.example.projekt_gymapp.security;
 
-import com.example.demo.repository.UserRepository;
+import org.example.projekt_gymapp.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Bean;

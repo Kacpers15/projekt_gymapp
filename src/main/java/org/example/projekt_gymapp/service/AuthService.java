@@ -1,14 +1,14 @@
 package org.example.projekt_gymapp.service;
 
-import com.example.demo.dto.AuthResponse;
-import com.example.demo.dto.DtoMapper;
-import com.example.demo.dto.LoginRequest;
-import com.example.demo.dto.RegisterRequest;
-import com.example.demo.exception.BusinessException;
-import com.example.demo.model.User;
-import com.example.demo.model.enums.Role;
-import com.example.demo.repository.UserRepository;
-import com.example.demo.security.JwtService;
+import org.example.projekt_gymapp.dto.AuthResponse;
+import org.example.projekt_gymapp.dto.DtoMapper;
+import org.example.projekt_gymapp.dto.LoginRequest;
+import org.example.projekt_gymapp.dto.RegisterRequest;
+import org.example.projekt_gymapp.exception.BusinessException;
+import org.example.projekt_gymapp.model.User;
+import org.example.projekt_gymapp.model.enums.Role;
+import org.example.projekt_gymapp.repository.UserRepository;
+import org.example.projekt_gymapp.security.JwtService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.crypto.password.PasswordEncoder;

@@ -1,9 +1,9 @@
 package org.example.projekt_gymapp.controller;
 
-import com.example.demo.dto.AuthResponse;
-import com.example.demo.dto.LoginRequest;
-import com.example.demo.dto.RegisterRequest;
-import com.example.demo.service.AuthService;
+import org.example.projekt_gymapp.dto.AuthResponse;
+import org.example.projekt_gymapp.dto.LoginRequest;
+import org.example.projekt_gymapp.dto.RegisterRequest;
+import org.example.projekt_gymapp.service.AuthService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.security.SecurityRequirements;
 import io.swagger.v3.oas.annotations.tags.Tag;
