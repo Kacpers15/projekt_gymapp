@@ -23,7 +23,7 @@ public class GymClientApp extends Application {
     @Override
     public void start(Stage stage) {
         this.stage = stage;
-        this.api = new ApiClient(System.getProperty("gym.api.url", "http://localhost:8080"));
+        this.api = new ApiClient(System.getProperty("gym.api.url", "http://localhost:8081"));
         stage.setTitle("GymManager");
         stage.setMinWidth(900);
         stage.setMinHeight(600);
