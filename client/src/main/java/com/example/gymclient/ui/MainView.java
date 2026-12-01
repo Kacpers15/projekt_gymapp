@@ -2,7 +2,7 @@ package com.example.gymclient.ui;
 
 import com.example.gymclient.api.ApiClient;
 import com.example.gymclient.model.UserDto;
-import com.example.gymclient.ui.tabs.UsersTab;
+import com.example.gymclient.ui.tabs.*;
 import com.example.gymclient.util.Fmt;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
