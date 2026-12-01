@@ -12,7 +12,6 @@ import javafx.scene.control.TextField;
 
 import java.util.List;
 
-/** Recepcja: rejestracja wejść i wyjść klubowiczów. */
 public class ReceptionTab extends TabView {
 
     private final ApiClient api;

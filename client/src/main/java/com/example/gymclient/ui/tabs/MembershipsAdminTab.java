@@ -13,7 +13,6 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
 
-/** Karnety klubowiczów: sprzedaż na recepcji, anulowanie i lista płatności. */
 public class MembershipsAdminTab extends TabView {
 
     private final ApiClient api;

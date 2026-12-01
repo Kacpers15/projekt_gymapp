@@ -13,7 +13,6 @@ import java.io.File;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 
-/** Import i eksport oferty karnetów oraz grafiku zajęć (JSON / XML). */
 public class TransferTab extends TabView {
 
     private final ApiClient api;
@@ -39,7 +38,6 @@ public class TransferTab extends TabView {
 
     @Override
     public void refresh() {
-        // brak danych do odświeżania
     }
 
     private Window window() {

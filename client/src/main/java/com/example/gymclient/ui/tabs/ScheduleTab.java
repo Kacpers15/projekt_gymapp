@@ -11,7 +11,6 @@ import javafx.scene.control.TableView;
 
 import java.util.List;
 
-/** Grafik zajęć na najbliższe 14 dni; klubowicz może się zapisać. */
 public class ScheduleTab extends TabView {
 
     private final ApiClient api;

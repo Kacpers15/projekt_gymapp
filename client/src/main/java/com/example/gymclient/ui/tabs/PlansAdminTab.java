@@ -11,7 +11,6 @@ import javafx.scene.layout.GridPane;
 import java.util.List;
 import java.util.Optional;
 
-/** Oferta karnetów – pełny CRUD dla administratora. */
 public class PlansAdminTab extends TabView {
 
     private final ApiClient api;

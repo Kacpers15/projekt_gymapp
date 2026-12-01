@@ -7,7 +7,6 @@ import javafx.scene.control.Label;
 import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.HBox;
 
-/** Wspólna baza zakładek: tytuł, pasek przycisków i odświeżanie danych. */
 public abstract class TabView {
 
     protected final BorderPane root = new BorderPane();
@@ -22,7 +21,6 @@ public abstract class TabView {
 
     public abstract String title();
 
-    /** Pobiera aktualne dane z serwera. */
     public abstract void refresh();
 
     public Node content() {

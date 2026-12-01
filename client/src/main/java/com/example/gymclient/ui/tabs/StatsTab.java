@@ -8,7 +8,6 @@ import javafx.scene.control.Label;
 import javafx.scene.layout.FlowPane;
 import javafx.scene.layout.VBox;
 
-/** Panel administratora z podsumowaniem. */
 public class StatsTab extends TabView {
 
     private final ApiClient api;
