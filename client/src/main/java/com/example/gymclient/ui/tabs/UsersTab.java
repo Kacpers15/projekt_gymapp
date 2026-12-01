@@ -12,7 +12,6 @@ import javafx.scene.layout.GridPane;
 import java.util.List;
 import java.util.Optional;
 
-/** Zarządzanie kontami (CRUD) – tylko administrator. */
 public class UsersTab extends TabView {
 
     private final ApiClient api;

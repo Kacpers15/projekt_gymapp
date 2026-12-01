@@ -18,10 +18,6 @@ import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Optional;
 
-/**
- * Zarządzanie zajęciami. Trener widzi swoje zajęcia, administrator – grafik wszystkich
- * (z wyborem trenera). Pod tabelą lista uczestników z oznaczaniem obecności.
- */
 public class ClassesManageTab extends TabView {
 
     private final ApiClient api;

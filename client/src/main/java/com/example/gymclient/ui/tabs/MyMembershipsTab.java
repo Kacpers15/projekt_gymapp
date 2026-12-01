@@ -14,7 +14,6 @@ import javafx.scene.layout.VBox;
 
 import java.util.List;
 
-/** Oferta karnetów z zakupem, moje karnety i historia płatności. */
 public class MyMembershipsTab extends TabView {
 
     private final ApiClient api;
