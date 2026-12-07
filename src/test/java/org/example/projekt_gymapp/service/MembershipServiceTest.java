@@ -58,7 +58,7 @@ class MembershipServiceTest {
 
         LocalDate today = TestData.NOW.toLocalDate();
         assertThat(result.startDate()).isEqualTo(today);
-        assertThat(result.endDate()).isEqualTo(today.plusDays(29)); // 30 dni łącznie z dniem startu
+        assertThat(result.endDate()).isEqualTo(today.plusDays(29));
         assertThat(result.remainingEntries()).isEqualTo(10);
         assertThat(result.status()).isEqualTo(MembershipStatus.ACTIVE);
 

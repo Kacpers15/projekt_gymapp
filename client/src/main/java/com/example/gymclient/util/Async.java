@@ -6,7 +6,6 @@ import javafx.concurrent.Task;
 import java.util.concurrent.Callable;
 import java.util.function.Consumer;
 
-/** Wykonuje zapytania do API w tle, żeby nie blokować interfejsu. */
 public final class Async {
 
     private Async() {
@@ -26,7 +25,6 @@ public final class Async {
         thread.start();
     }
 
-    /** Wariant bez wyniku. */
     public static void run(ThrowingRunnable work, Runnable onSuccess) {
         run(() -> {
             work.run();

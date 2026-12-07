@@ -5,7 +5,6 @@ import jakarta.validation.constraints.NotNull;
 
 import java.time.LocalDate;
 
-/** Sprzedaż karnetu na recepcji (administrator wybiera klubowicza). */
 public record SellMembershipRequest(
         @NotNull Long userId,
         @NotNull Long planId,

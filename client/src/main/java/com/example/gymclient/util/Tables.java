@@ -6,7 +6,6 @@ import javafx.scene.control.TableView;
 
 import java.util.function.Function;
 
-/** Pomocnik do budowania tabel z rekordów. */
 public final class Tables {
 
     private Tables() {

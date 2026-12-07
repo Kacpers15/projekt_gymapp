@@ -71,10 +71,6 @@ public class UserService {
         return DtoMapper.toResponse(user);
     }
 
-    /**
-     * "Usunięcie" użytkownika to dezaktywacja konta – jego karnety, płatności i wejścia
-     * muszą zostać w historii.
-     */
     @Transactional
     public void deactivate(Long id, Long currentUserId) {
         if (id.equals(currentUserId)) {

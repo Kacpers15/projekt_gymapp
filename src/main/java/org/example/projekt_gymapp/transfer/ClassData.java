@@ -6,10 +6,6 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
-/**
- * Zajęcia w pliku importu/eksportu. Trener jest wskazany adresem email,
- * a daty są w formacie ISO-8601 (np. 2026-11-03T18:00).
- */
 @Data
 @NoArgsConstructor
 @AllArgsConstructor

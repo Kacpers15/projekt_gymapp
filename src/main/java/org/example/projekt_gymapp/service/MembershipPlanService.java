@@ -54,7 +54,6 @@ public class MembershipPlanService {
         return DtoMapper.toResponse(plan);
     }
 
-    /** Plan, który ktoś już kupił, nie może zniknąć z historii – wtedy wycofujemy go ze sprzedaży. */
     @Transactional
     public void delete(Long id) {
         MembershipPlan plan = getEntity(id);

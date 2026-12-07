@@ -22,7 +22,6 @@ public interface MembershipRepository extends JpaRepository<Membership, Long> {
 
     long countByStatus(MembershipStatus status);
 
-    /** Oznacza jako wygasłe wszystkie aktywne karnety, których data końca minęła. */
     @Modifying
     @Query("update Membership m set m.status = :expired where m.status = :active and m.endDate < :today")
     int expireOutdated(@Param("today") LocalDate today,

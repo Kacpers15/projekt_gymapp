@@ -1,6 +1,5 @@
 package com.example.gymclient;
 
-
 import com.example.gymclient.api.ApiClient;
 import com.example.gymclient.model.AuthResponse;
 import com.example.gymclient.ui.LoginView;

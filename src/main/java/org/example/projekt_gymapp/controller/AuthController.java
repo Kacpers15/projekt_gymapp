@@ -16,7 +16,7 @@ import org.springframework.web.bind.annotation.*;
 @RequestMapping("/api/auth")
 @RequiredArgsConstructor
 @Tag(name = "Uwierzytelnianie", description = "Rejestracja i logowanie (zwraca token JWT)")
-@SecurityRequirements // endpointy publiczne – bez tokenu
+@SecurityRequirements
 public class AuthController {
 
     private final AuthService authService;

@@ -36,14 +36,12 @@ public class MembershipService {
     private final UserService userService;
     private final Clock clock;
 
-    /** Zakup karnetu przez zalogowanego klubowicza (płatność od razu zaksięgowana). */
     @Transactional
     public MembershipResponse purchase(Long userId, PurchaseRequest req) {
         return DtoMapper.toResponse(createMembership(userService.getEntity(userId), req.planId(),
                 req.paymentMethod(), req.startDate()));
     }
 
-    /** Sprzedaż karnetu na recepcji. */
     @Transactional
     public MembershipResponse sell(SellMembershipRequest req) {
         return DtoMapper.toResponse(createMembership(userService.getEntity(req.userId()), req.planId(),
@@ -62,7 +60,6 @@ public class MembershipService {
                 .map(DtoMapper::toResponse).toList();
     }
 
-    /** Anulowanie karnetu (administrator lub właściciel). Zaksięgowana płatność zostaje oznaczona jako zwrócona. */
     @Transactional
     public MembershipResponse cancel(Long membershipId, AuthUser currentUser) {
         Membership m = getEntity(membershipId);
@@ -79,9 +76,6 @@ public class MembershipService {
         return DtoMapper.toResponse(m);
     }
 
-    /**
-     * Karnet uprawniający do wejścia dziś. Przy kilku ważnych wybiera ten, który kończy się najwcześniej.
-     */
     @Transactional(readOnly = true)
     public Optional<Membership> findValidMembership(Long userId, boolean requireClasses) {
         LocalDate today = LocalDate.now(clock);
@@ -91,7 +85,6 @@ public class MembershipService {
                 .min(Comparator.comparing(Membership::getEndDate));
     }
 
-    /** Wywoływane codziennie przez harmonogram – oznacza przeterminowane karnety jako wygasłe. */
     @Transactional
     public int expireOutdatedMemberships() {
         return membershipRepository.expireOutdated(LocalDate.now(clock), MembershipStatus.ACTIVE, MembershipStatus.EXPIRED);

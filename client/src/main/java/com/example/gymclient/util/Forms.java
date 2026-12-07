@@ -12,7 +12,6 @@ import java.math.BigDecimal;
 import java.time.LocalTime;
 import java.time.format.DateTimeParseException;
 
-/** Budowanie prostych formularzy i parsowanie pól. */
 public final class Forms {
 
     private Forms() {

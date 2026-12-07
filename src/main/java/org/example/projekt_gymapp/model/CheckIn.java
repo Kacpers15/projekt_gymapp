@@ -5,9 +5,6 @@ import lombok.*;
 
 import java.time.LocalDateTime;
 
-/**
- * Wejście klubowicza na siłownię (rejestrowane na recepcji).
- */
 @Entity
 @Table(name = "check_ins")
 @Getter
@@ -25,7 +22,6 @@ public class CheckIn {
     @JoinColumn(name = "member_id", nullable = false)
     private User member;
 
-    /** Karnet, na podstawie którego wpuszczono klubowicza. */
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "membership_id", nullable = false)
     private Membership membership;

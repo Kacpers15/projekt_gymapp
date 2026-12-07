@@ -55,7 +55,6 @@ public class SecurityConfig {
         return new BCryptPasswordEncoder();
     }
 
-    /** Używany przez Spring Security; wyłącza też domyślnego użytkownika "user" z losowym hasłem. */
     @Bean
     public UserDetailsService userDetailsService(UserRepository userRepository) {
         return email -> userRepository.findByEmailIgnoreCase(email)

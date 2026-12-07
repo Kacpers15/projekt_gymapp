@@ -6,9 +6,6 @@ import lombok.*;
 
 import java.time.LocalDateTime;
 
-/**
- * Zajęcia grupowe w grafiku (np. "Joga, wtorek 18:00, sala 2").
- */
 @Entity
 @Table(name = "gym_classes")
 @Getter

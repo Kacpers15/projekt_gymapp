@@ -29,7 +29,6 @@ import java.util.Set;
 @RequiredArgsConstructor
 public class GymClassService {
 
-    /** Statusy rezerwacji, które zajmują miejsce na zajęciach. */
     static final Set<BookingStatus> OCCUPYING = EnumSet.of(BookingStatus.BOOKED, BookingStatus.ATTENDED, BookingStatus.NO_SHOW);
 
     private final GymClassRepository classRepository;
@@ -37,7 +36,6 @@ public class GymClassService {
     private final UserService userService;
     private final Clock clock;
 
-    /** Grafik zajęć w przedziale dat (domyślnie od teraz do 14 dni naprzód). */
     @Transactional(readOnly = true)
     public List<GymClassResponse> findSchedule(LocalDateTime from, LocalDateTime to) {
         LocalDateTime start = from != null ? from : LocalDateTime.now(clock);
@@ -86,7 +84,6 @@ public class GymClassService {
         return toResponse(gymClass);
     }
 
-    /** Odwołanie zajęć – wszystkie aktywne rezerwacje zostają anulowane. */
     @Transactional
     public GymClassResponse cancel(Long id, AuthUser currentUser) {
         GymClass gymClass = getEntity(id);
@@ -100,7 +97,6 @@ public class GymClassService {
         return toResponse(gymClass);
     }
 
-    /** Usunięcie zajęć możliwe tylko, jeśli nikt się na nie nie zapisał (inaczej – odwołaj). */
     @Transactional
     public void delete(Long id, AuthUser currentUser) {
         GymClass gymClass = getEntity(id);

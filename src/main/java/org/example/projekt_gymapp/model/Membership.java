@@ -6,9 +6,6 @@ import lombok.*;
 
 import java.time.LocalDate;
 
-/**
- * Konkretny karnet kupiony przez klubowicza.
- */
 @Entity
 @Table(name = "memberships")
 @Getter
@@ -36,14 +33,12 @@ public class Membership {
     @Column(nullable = false)
     private LocalDate endDate;
 
-    /** Pozostała liczba wejść (dla karnetów z limitem); null = bez limitu. */
     private Integer remainingEntries;
 
     @Enumerated(EnumType.STRING)
     @Column(nullable = false, length = 20)
     private MembershipStatus status;
 
-    /** Karnet jest ważny w danym dniu: aktywny, w zakresie dat i z dostępnymi wejściami. */
     public boolean isValidOn(LocalDate date) {
         return status == MembershipStatus.ACTIVE
                 && !date.isBefore(startDate)

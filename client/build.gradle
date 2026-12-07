@@ -17,7 +17,6 @@ repositories {
 def javafxVersion = '21.0.5'
 def jacksonVersion = '2.17.2'
 
-// JavaFX ma osobne paczki dla każdego systemu – wybieramy tę dla bieżącego
 def osName = System.getProperty('os.name').toLowerCase()
 def osArch = System.getProperty('os.arch')
 def javafxPlatform = osName.contains('win') ? 'win'
@@ -37,12 +36,9 @@ application {
 }
 
 tasks.named('run') {
-    // adres serwera można zmienić: gradlew run -PapiUrl=http://inny-host:8080
     systemProperty 'gym.api.url', project.findProperty('apiUrl') ?: 'http://localhost:8080'
 }
 
-// Wycisza ostrzeżenia nowszych JDK (24+) o natywnym dostępie i sun.misc.Unsafe używanym przez JavaFX.
-// Flaga --sun-misc-unsafe-memory-access istnieje dopiero od JDK 23, więc dodajemy ją tylko tam.
 tasks.withType(JavaExec).configureEach {
     jvmArgs '--enable-native-access=ALL-UNNAMED'
     jvmArgumentProviders.add(new UnsafeAccessArgs(task: it))

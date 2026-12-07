@@ -17,7 +17,6 @@ import java.net.http.HttpResponse;
 import java.nio.charset.StandardCharsets;
 import java.time.Duration;
 
-/** Prosty klient REST API serwera GymManager (JSON + token JWT). */
 public class ApiClient {
 
     private final String baseUrl;
@@ -59,7 +58,6 @@ public class ApiClient {
         }
     }
 
-    /** Pobiera surową treść (np. plik eksportu XML/JSON). */
     public String getText(String path) {
         return send(request(path).GET(), "*/*");
     }
@@ -72,7 +70,6 @@ public class ApiClient {
         send(request(path).POST(json(body)).header("Content-Type", "application/json"), "application/json");
     }
 
-    /** Wysyła surową treść z podanym Content-Type (import plików JSON/XML). */
     public <T> T postText(String path, String content, String contentType, Class<T> type) {
         var builder = request(path)
                 .POST(HttpRequest.BodyPublishers.ofString(content, StandardCharsets.UTF_8))

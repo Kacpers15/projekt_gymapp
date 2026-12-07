@@ -7,7 +7,6 @@ import lombok.NoArgsConstructor;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Główny obiekt pliku importu/eksportu: oferta karnetów i grafik zajęć. */
 @Data
 @NoArgsConstructor
 @XmlRootElement(name = "gymData")

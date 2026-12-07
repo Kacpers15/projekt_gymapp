@@ -6,9 +6,6 @@ import lombok.*;
 
 import java.time.LocalDateTime;
 
-/**
- * Zapis klubowicza na zajęcia grupowe.
- */
 @Entity
 @Table(name = "bookings")
 @Getter

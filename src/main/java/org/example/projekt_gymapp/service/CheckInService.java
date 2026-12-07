@@ -28,7 +28,6 @@ public class CheckInService {
     private final MembershipService membershipService;
     private final Clock clock;
 
-    /** Rejestracja wejścia na recepcji: sprawdza karnet i zużywa jedno wejście (dla karnetów z limitem). */
     @Transactional
     public CheckInResponse checkIn(CheckInRequest req) {
         User member = findMember(req);
