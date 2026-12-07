@@ -13,7 +13,6 @@ import java.time.Clock;
 import java.time.LocalDateTime;
 import java.time.ZoneId;
 
-/** Wspólne obiekty testowe dla testów jednostkowych. */
 final class TestData {
 
     static final ZoneId ZONE = ZoneId.of("Europe/Warsaw");

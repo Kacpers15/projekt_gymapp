@@ -26,7 +26,6 @@ import java.util.Set;
 @RequiredArgsConstructor
 public class BookingService {
 
-    /** Rezerwację można anulować najpóźniej tyle godzin przed zajęciami. */
     static final int CANCEL_DEADLINE_HOURS = 2;
 
     private final BookingRepository bookingRepository;
@@ -93,7 +92,6 @@ public class BookingService {
         return DtoMapper.toResponse(booking);
     }
 
-    /** Trener (lub administrator) zaznacza obecność klubowicza na zajęciach. */
     @Transactional
     public BookingResponse markAttendance(Long bookingId, boolean attended, AuthUser currentUser) {
         Booking booking = getEntity(bookingId);

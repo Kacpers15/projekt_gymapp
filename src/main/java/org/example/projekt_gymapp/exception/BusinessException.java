@@ -3,7 +3,6 @@ package org.example.projekt_gymapp.exception;
 import lombok.Getter;
 import org.springframework.http.HttpStatus;
 
-/** Naruszenie reguły biznesowej (np. brak miejsc na zajęciach) → domyślnie HTTP 409. */
 @Getter
 public class BusinessException extends RuntimeException {
 

@@ -8,7 +8,6 @@ import lombok.NoArgsConstructor;
 
 import java.math.BigDecimal;
 
-/** Karnet w pliku importu/eksportu (JSON i XML). */
 @Data
 @NoArgsConstructor
 @AllArgsConstructor

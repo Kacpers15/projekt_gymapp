@@ -15,7 +15,6 @@ import java.time.temporal.ChronoUnit;
 import java.util.Date;
 import java.util.Optional;
 
-/** Generowanie i weryfikacja tokenów JWT (HS256). */
 @Service
 public class JwtService {
 
@@ -49,7 +48,6 @@ public class JwtService {
                 .compact();
     }
 
-    /** Zwraca dane użytkownika z poprawnego tokenu albo pusty Optional, gdy token jest zły lub wygasł. */
     public Optional<AuthUser> parseToken(String token) {
         try {
             Claims claims = Jwts.parser()

@@ -3,7 +3,6 @@ package org.example.projekt_gymapp.exception;
 import java.time.LocalDateTime;
 import java.util.Map;
 
-/** Jednolity format odpowiedzi z błędem. */
 public record ApiError(
         LocalDateTime timestamp,
         int status,

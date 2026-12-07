@@ -6,7 +6,6 @@ import jakarta.validation.constraints.Size;
 
 import java.time.LocalDate;
 
-/** Edycja własnego profilu przez zalogowanego użytkownika. */
 public record ProfileUpdateRequest(
         @NotBlank @Size(max = 50) String firstName,
         @NotBlank @Size(max = 50) String lastName,

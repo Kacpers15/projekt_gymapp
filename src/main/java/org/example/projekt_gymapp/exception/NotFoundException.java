@@ -1,6 +1,5 @@
 package org.example.projekt_gymapp.exception;
 
-/** Zasób nie istnieje → HTTP 404. */
 public class NotFoundException extends RuntimeException {
 
     public NotFoundException(String message) {

@@ -4,7 +4,6 @@ import org.example.projekt_gymapp.model.*;
 
 import java.time.LocalDate;
 
-/** Mapowanie encji na obiekty DTO zwracane przez API. */
 public final class DtoMapper {
 
     private DtoMapper() {

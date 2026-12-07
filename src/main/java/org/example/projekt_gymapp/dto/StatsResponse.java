@@ -2,7 +2,6 @@ package org.example.projekt_gymapp.dto;
 
 import java.math.BigDecimal;
 
-/** Podsumowanie dla panelu administratora. */
 public record StatsResponse(
         long activeMembers,
         long activeTrainers,

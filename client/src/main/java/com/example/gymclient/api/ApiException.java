@@ -1,6 +1,5 @@
 package com.example.gymclient.api;
 
-/** Błąd zwrócony przez serwer (komunikat z pola "message") albo błąd połączenia. */
 public class ApiException extends RuntimeException {
 
     private final int status;

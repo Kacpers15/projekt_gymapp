@@ -7,11 +7,8 @@ import lombok.*;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
-/**
- * Użytkownik systemu – klubowicz, trener lub administrator (rozróżnienie przez {@link Role}).
- */
 @Entity
-@Table(name = "users") // "user" jest słowem zastrzeżonym w MySQL
+@Table(name = "users")
 @Getter
 @Setter
 @NoArgsConstructor
@@ -27,7 +24,7 @@ public class User {
     private String email;
 
     @Column(nullable = false)
-    private String password; // hash (BCrypt), nigdy jawne hasło
+    private String password;
 
     @Column(nullable = false, length = 50)
     private String firstName;

@@ -27,10 +27,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-/**
- * Eksport i import danych siłowni (karnety + grafik zajęć) w formatach JSON i XML.
- * JSON obsługuje Jackson (konwersja w kontrolerze), XML – JAXB.
- */
 @Service
 @RequiredArgsConstructor
 public class DataTransferService {
@@ -77,11 +73,6 @@ public class DataTransferService {
         }
     }
 
-    /**
-     * Import danych: karnety są dopasowywane po nazwie (aktualizacja albo utworzenie),
-     * zajęcia są dodawane, jeśli w grafiku nie ma jeszcze takich samych (nazwa + termin + trener).
-     * Błędne pozycje są pomijane i opisane w wyniku.
-     */
     @Transactional
     public ImportResult importData(GymDataExport data) {
         if (data == null) {

@@ -8,9 +8,6 @@ import lombok.*;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
-/**
- * Płatność za karnet.
- */
 @Entity
 @Table(name = "payments")
 @Getter

@@ -4,10 +4,6 @@ import jakarta.validation.constraints.*;
 
 import java.time.LocalDateTime;
 
-/**
- * Tworzenie/edycja zajęć. Trener tworzy zajęcia dla siebie (trainerId ignorowane),
- * administrator musi wskazać trenera.
- */
 public record GymClassRequest(
         @NotBlank @Size(max = 100) String name,
         @Size(max = 500) String description,

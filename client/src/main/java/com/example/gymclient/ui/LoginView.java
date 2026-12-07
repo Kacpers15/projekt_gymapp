@@ -15,7 +15,6 @@ import javafx.scene.layout.VBox;
 
 import java.util.function.Consumer;
 
-/** Ekran logowania i rejestracji klubowicza. */
 public class LoginView {
 
     private final ApiClient api;

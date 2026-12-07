@@ -8,7 +8,6 @@ import jakarta.validation.constraints.Size;
 
 import java.time.LocalDate;
 
-/** Edycja użytkownika przez administratora. Puste hasło = bez zmiany. */
 public record UserUpdateRequest(
         @NotBlank @Size(max = 50) String firstName,
         @NotBlank @Size(max = 50) String lastName,

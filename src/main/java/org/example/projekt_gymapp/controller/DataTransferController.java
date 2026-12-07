@@ -15,10 +15,6 @@ import org.springframework.web.bind.annotation.*;
 
 import java.nio.charset.StandardCharsets;
 
-/**
- * Import i eksport oferty karnetów oraz grafiku zajęć.
- * Format wybiera parametr ?format=json|xml (eksport) albo nagłówek Content-Type (import).
- */
 @RestController
 @RequestMapping("/api/transfer")
 @RequiredArgsConstructor

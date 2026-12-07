@@ -64,7 +64,6 @@ public class GlobalExceptionHandler {
 
     @ExceptionHandler(Exception.class)
     public ResponseEntity<ApiError> handleOther(Exception ex, HttpServletRequest req) {
-        // Wyjątki Springa z własnym kodem HTTP (np. 404 dla nieznanej ścieżki, 405 dla złej metody)
         if (ex instanceof ErrorResponse errorResponse) {
             HttpStatus status = HttpStatus.valueOf(errorResponse.getStatusCode().value());
             return build(status, ex.getMessage(), req);

@@ -15,10 +15,6 @@ import org.springframework.test.web.servlet.MockMvc;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
-/**
- * Baza testów integracyjnych: pełna aplikacja Spring Boot + baza H2 w pamięci + MockMvc.
- * Przed każdym testem baza jest czyszczona i zakładane jest konto administratora.
- */
 @SpringBootTest
 @AutoConfigureMockMvc
 abstract class IntegrationTestBase {
@@ -64,7 +60,6 @@ abstract class IntegrationTestBase {
         return login(ADMIN_EMAIL, ADMIN_PASSWORD);
     }
 
-    /** Rejestruje klubowicza i zwraca jego token. */
     String registerMember(String email) throws Exception {
         String body = """
                 {"email": "%s", "password": "haslo123", "firstName": "Jan", "lastName": "Testowy"}

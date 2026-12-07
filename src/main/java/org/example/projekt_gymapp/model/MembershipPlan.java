@@ -5,9 +5,6 @@ import lombok.*;
 
 import java.math.BigDecimal;
 
-/**
- * Rodzaj karnetu oferowany przez siłownię (np. "Open miesięczny", "Studencki", "10 wejść").
- */
 @Entity
 @Table(name = "membership_plans")
 @Getter
@@ -30,18 +27,15 @@ public class MembershipPlan {
     @Column(nullable = false)
     private Integer durationDays;
 
-    /** Limit wejść w okresie karnetu; null = bez limitu. */
     private Integer entryLimit;
 
     @Column(nullable = false, precision = 10, scale = 2)
     private BigDecimal price;
 
-    /** Czy karnet obejmuje zajęcia grupowe. */
     @Builder.Default
     @Column(nullable = false)
     private boolean includesClasses = true;
 
-    /** Czy plan jest jeszcze w sprzedaży. */
     @Builder.Default
     @Column(nullable = false)
     private boolean active = true;

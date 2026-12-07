@@ -6,7 +6,6 @@ import jakarta.validation.constraints.NotNull;
 
 import java.time.LocalDate;
 
-/** Zakup karnetu przez klubowicza. Brak startDate = od dziś. */
 public record PurchaseRequest(
         @NotNull Long planId,
         @NotNull PaymentMethod paymentMethod,

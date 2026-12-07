@@ -79,7 +79,7 @@ class DataTransferServiceTest {
         when(userRepository.findByEmailIgnoreCase("nikt@gym.pl")).thenReturn(Optional.empty());
 
         GymDataExport data = new GymDataExport();
-        data.getPlans().add(new PlanData("", null, 30, null, BigDecimal.ONE, true, true));               // brak nazwy
+        data.getPlans().add(new PlanData("", null, 30, null, BigDecimal.ONE, true, true));
         data.getClasses().add(new ClassData("Joga", null, "trener@gym.pl", "2026-11-03T18:00", "2026-11-03T19:00", 12, null, null));
         data.getClasses().add(new ClassData("Pilates", null, "nikt@gym.pl", "2026-11-03T18:00", "2026-11-03T19:00", 12, null, null));
         data.getClasses().add(new ClassData("Crossfit", null, "trener@gym.pl", "jutro", "pojutrze", 12, null, null));

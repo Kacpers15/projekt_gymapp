@@ -19,7 +19,6 @@ import javafx.scene.layout.Region;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Główne okno – zestaw zakładek zależy od roli zalogowanego użytkownika. */
 public class MainView {
 
     private final BorderPane root = new BorderPane();

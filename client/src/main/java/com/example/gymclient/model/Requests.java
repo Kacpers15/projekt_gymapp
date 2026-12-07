@@ -4,7 +4,6 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
-/** Obiekty wysyłane do API (odpowiadają DTO żądań na serwerze). */
 public final class Requests {
 
     private Requests() {
